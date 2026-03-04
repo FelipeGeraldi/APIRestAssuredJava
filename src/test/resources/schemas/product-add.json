@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "integer" },
+    "title": { "type": "string" },
+    "price": { "type": "number" },
+    "discountPercentage": { "type": "number" },
+    "stock": { "type": "integer" },
+    "rating": { "type": "number" },
+    "thumbnail": { "type": "string" },
+    "description": { "type": "string" },
+    "brand": { "type": "string" },
+    "category": { "type": "string" }
+  },
+  "required": [
+    "id",
+    "title",
+    "price",
+    "discountPercentage",
+    "stock",
+    "rating",
+    "thumbnail",
+    "description",
+    "brand",
+    "category"
+  ]
+}
+

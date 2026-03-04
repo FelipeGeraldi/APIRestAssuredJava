@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "integer" },
+    "title": { "type": "string" },
+    "description": { "type": "string" },
+    "category": { "type": "string" },
+    "price": { "type": "number" },
+    "discountPercentage": { "type": "number" },
+    "rating": { "type": "number" },
+    "stock": { "type": "integer" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "brand": { "type": "string" },
+    "sku": { "type": "string" },
+    "weight": { "type": "integer" },
+    "dimensions": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "width": { "type": "number" },
+        "height": { "type": "number" },
+        "depth": { "type": "number" }
+      },
+      "required": ["width", "height", "depth"]
+    },
+    "warrantyInformation": { "type": "string" },
+    "shippingInformation": { "type": "string" },
+    "availabilityStatus": { "type": "string" },
+    "reviews": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "rating": { "type": "integer" },
+          "comment": { "type": "string" },
+          "date": { "type": "string" },
+          "reviewerName": { "type": "string" },
+          "reviewerEmail": { "type": "string" }
+        },
+        "required": ["rating", "comment", "date", "reviewerName", "reviewerEmail"]
+      }
+    },
+    "returnPolicy": { "type": "string" },
+    "minimumOrderQuantity": { "type": "integer" },
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" },
+        "barcode": { "type": "string" },
+        "qrCode": { "type": "string" }
+      },
+      "required": ["createdAt", "updatedAt", "barcode", "qrCode"]
+    },
+    "images": { "type": "array", "items": { "type": "string" } },
+    "thumbnail": { "type": "string" }
+  },
+  "required": [
+    "id",
+    "title",
+    "description",
+    "category",
+    "price",
+    "discountPercentage",
+    "rating",
+    "stock",
+    "tags",
+    "sku",
+    "weight",
+    "dimensions",
+    "warrantyInformation",
+    "shippingInformation",
+    "availabilityStatus",
+    "reviews",
+    "returnPolicy",
+    "minimumOrderQuantity",
+    "meta",
+    "images",
+    "thumbnail"
+  ]
+}
+

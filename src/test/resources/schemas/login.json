@@ -1,0 +1,10 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "code": { "type": "integer" },
+    "type": { "type": "string" },
+    "message": { "type": "string" }
+  },
+  "description": "Petstore login retorna objeto com code, type e message (sessão)"
+}
